@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Responsive canvas</title><desc id="desc">Desktop, tablet and phone screens arranged on a blue field.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d385c"/><stop offset="1" stop-color="#2388c4"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-opacity=".25"/></filter></defs>
+  <rect width="800" height="520" rx="34" fill="url(#bg)"/>
+  <circle cx="680" cy="90" r="90" fill="#fff" opacity=".08"/><circle cx="80" cy="450" r="130" fill="#fff" opacity=".06"/>
+  <g filter="url(#s)"><rect x="95" y="92" width="430" height="282" rx="18" fill="#fff"/><rect x="115" y="116" width="390" height="42" rx="8" fill="#132a44"/><circle cx="137" cy="137" r="8" fill="#f39a32"/><rect x="115" y="182" width="245" height="160" rx="10" fill="#dbeef8"/><rect x="378" y="182" width="127" height="72" rx="10" fill="#f5b55f"/><rect x="378" y="270" width="127" height="72" rx="10" fill="#7545a6"/></g>
+  <g filter="url(#s)"><rect x="475" y="188" width="198" height="258" rx="22" fill="#fff"/><rect x="493" y="215" width="162" height="34" rx="7" fill="#132a44"/><rect x="493" y="270" width="162" height="80" rx="9" fill="#dbeef8"/><rect x="493" y="366" width="76" height="54" rx="9" fill="#f39a32"/><rect x="579" y="366" width="76" height="54" rx="9" fill="#1f6fa8"/></g>
+  <g filter="url(#s)"><rect x="625" y="278" width="100" height="196" rx="26" fill="#fff"/><rect x="638" y="313" width="74" height="28" rx="6" fill="#132a44"/><rect x="638" y="354" width="74" height="58" rx="7" fill="#f5b55f"/><circle cx="675" cy="447" r="8" fill="#d8e8f2"/></g>
+  <text x="96" y="424" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="700">One idea. Every screen.</text>
+</svg>
