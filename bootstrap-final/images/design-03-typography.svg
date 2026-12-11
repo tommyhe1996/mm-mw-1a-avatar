@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Typography composition</title><desc id="desc">Letterforms, grid lines and text blocks organized in a modern layout.</desc>
+  <rect width="800" height="520" rx="34" fill="#132a44"/>
+  <g stroke="#fff" opacity=".12"><path d="M80 0V520M200 0V520M320 0V520M440 0V520M560 0V520M680 0V520"/><path d="M0 100H800M0 220H800M0 340H800M0 460H800"/></g>
+  <text x="58" y="245" fill="#f39a32" font-family="Georgia,serif" font-size="220" font-weight="700">A</text>
+  <text x="250" y="150" fill="#fff" font-family="Arial,sans-serif" font-size="42" font-weight="700" letter-spacing="6">AUTHENTIC</text>
+  <text x="252" y="218" fill="#a9d7f2" font-family="Georgia,serif" font-size="56" font-style="italic">visual voice</text>
+  <rect x="252" y="254" width="388" height="14" rx="7" fill="#7545a6"/><rect x="252" y="288" width="298" height="12" rx="6" fill="#f39a32"/>
+  <text x="58" y="430" fill="#fff" font-family="Arial,sans-serif" font-size="28">TYPE · RHYTHM · HIERARCHY</text>
+  <circle cx="688" cy="394" r="60" fill="none" stroke="#f39a32" stroke-width="12"/><circle cx="688" cy="394" r="25" fill="#176aa3"/>
+</svg>

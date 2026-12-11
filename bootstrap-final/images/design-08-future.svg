@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Designing forward</title><desc id="desc">A bright path travels toward a creative horizon and floating design tools.</desc>
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7545a6"/><stop offset="1" stop-color="#176aa3"/></linearGradient><linearGradient id="path" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f39a32"/></linearGradient></defs>
+  <rect width="800" height="520" fill="url(#sky)"/>
+  <circle cx="400" cy="170" r="105" fill="#ffcf8b" opacity=".9"/><circle cx="400" cy="170" r="72" fill="#fff" opacity=".5"/>
+  <path d="M0 355Q150 265 300 345T610 330T800 305V520H0Z" fill="#0d385c"/>
+  <path d="M335 520Q380 340 400 245Q420 340 500 520Z" fill="url(#path)"/>
+  <g fill="#fff" stroke="#132a44" stroke-width="6"><rect x="90" y="110" width="112" height="82" rx="13"/><rect x="590" y="94" width="126" height="96" rx="13"/><circle cx="135" cy="287" r="50"/><rect x="610" y="260" width="85" height="85" rx="18" transform="rotate(12 652 302)"/></g>
+  <g fill="#f39a32"><rect x="108" y="131" width="76" height="14" rx="7"/><rect x="108" y="159" width="48" height="11" rx="5"/><circle cx="135" cy="287" r="18"/><path d="M620 120H688V165H620Z"/><path d="M634 280L675 302L634 324Z"/></g>
+  <text x="400" y="470" text-anchor="middle" fill="#132a44" font-family="Arial,sans-serif" font-size="30" font-weight="800">DESIGNING MY NEXT CHAPTER</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Color with purpose</title><desc id="desc">Bold circles and geometric shapes in blue, orange and purple.</desc>
+  <rect width="800" height="520" rx="34" fill="#f7f3ed"/>
+  <path d="M0 410 C180 260 260 530 455 355 C600 225 700 340 800 205 V520 H0Z" fill="#0d385c"/>
+  <circle cx="250" cy="210" r="150" fill="#176aa3"/><circle cx="410" cy="190" r="112" fill="#f39a32"/><circle cx="520" cy="275" r="132" fill="#7545a6" opacity=".92"/>
+  <circle cx="410" cy="190" r="47" fill="#fff" opacity=".86"/><rect x="90" y="80" width="78" height="78" rx="13" fill="#132a44" transform="rotate(-12 129 119)"/>
+  <path d="M605 72 L720 138 L610 205Z" fill="#ffcf8b"/>
+  <g fill="#fff"><circle cx="90" cy="455" r="7"/><circle cx="118" cy="455" r="7"/><circle cx="146" cy="455" r="7"/></g>
+  <text x="520" y="455" fill="#fff" font-family="Arial,sans-serif" font-size="29" font-weight="700">CALM + COURAGE</text>
+</svg>

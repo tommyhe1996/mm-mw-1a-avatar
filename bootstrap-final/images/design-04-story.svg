@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Story frames</title><desc id="desc">Four storyboard frames moving from an idea to a shared creative result.</desc>
+  <rect width="800" height="520" rx="34" fill="#fff3df"/>
+  <g font-family="Arial,sans-serif"><text x="54" y="72" fill="#8b3e0a" font-size="30" font-weight="700">A STORY BECOMES A DESIGN</text></g>
+  <g stroke="#132a44" stroke-width="8" fill="#fff">
+    <rect x="55" y="105" width="155" height="250" rx="14"/><rect x="235" y="105" width="155" height="250" rx="14"/><rect x="415" y="105" width="155" height="250" rx="14"/><rect x="595" y="105" width="150" height="250" rx="14"/>
+  </g>
+  <g fill="#176aa3"><circle cx="132" cy="183" r="39"/><path d="M92 276 Q132 205 172 276Z"/></g><g stroke="#f39a32" stroke-width="9"><path d="M132 126V105M82 145L64 129M182 145L200 129"/></g>
+  <g fill="none" stroke="#7545a6" stroke-width="9"><path d="M268 175Q312 128 356 175Q318 222 268 175Z"/><path d="M273 270L352 232M273 232L352 270"/></g>
+  <g><rect x="444" y="145" width="97" height="125" rx="10" fill="#d9edf8"/><rect x="458" y="161" width="69" height="13" rx="6" fill="#132a44"/><rect x="458" y="188" width="69" height="50" rx="7" fill="#f39a32"/></g>
+  <g fill="#176aa3"><circle cx="632" cy="180" r="25"/><circle cx="706" cy="180" r="25"/><path d="M632 220Q669 274 706 220" fill="none" stroke="#176aa3" stroke-width="10"/></g>
+  <path d="M132 389 C280 455 470 340 668 407" fill="none" stroke="#f39a32" stroke-width="12" stroke-linecap="round"/><circle cx="132" cy="389" r="13" fill="#8b3e0a"/><circle cx="668" cy="407" r="13" fill="#8b3e0a"/>
+  <text x="56" y="478" fill="#132a44" font-family="Arial,sans-serif" font-size="23" font-weight="700">IMAGINE</text><text x="257" y="478" fill="#132a44" font-family="Arial,sans-serif" font-size="23" font-weight="700">SKETCH</text><text x="441" y="478" fill="#132a44" font-family="Arial,sans-serif" font-size="23" font-weight="700">BUILD</text><text x="615" y="478" fill="#132a44" font-family="Arial,sans-serif" font-size="23" font-weight="700">SHARE</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">Rhythm in motion</title><desc id="desc">Repeated frames, curved paths and changing scale suggest animation.</desc>
+  <rect width="800" height="520" fill="#0d385c"/>
+  <path d="M60 360C190 80 380 490 740 135" fill="none" stroke="#f39a32" stroke-width="15" stroke-linecap="round"/>
+  <path d="M74 395C270 190 420 500 716 220" fill="none" stroke="#a9d7f2" stroke-width="5" stroke-dasharray="12 18"/>
+  <g fill="#7545a6" stroke="#fff" stroke-width="7"><circle cx="126" cy="260" r="32"/><circle cx="266" cy="215" r="44"/><circle cx="418" cy="315" r="58"/><circle cx="590" cy="246" r="74"/></g>
+  <g fill="#fff"><path d="M113 260L137 246V274Z"/><path d="M250 215L282 196V234Z"/><path d="M397 315L439 291V339Z"/><path d="M563 246L619 214V278Z"/></g>
+  <rect x="68" y="57" width="196" height="54" rx="27" fill="#fff" opacity=".1"/><text x="92" y="93" fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="700">FRAME BY FRAME</text>
+  <g fill="#f39a32"><circle cx="683" cy="405" r="8"/><circle cx="713" cy="405" r="8"/><circle cx="743" cy="405" r="8"/></g>
+</svg>
